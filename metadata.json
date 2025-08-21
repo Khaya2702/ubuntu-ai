@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Business Agent Demo",
+  "description": "A configurable, POPIA-compliant, multilingual AI voice and chat agent demo for SMEs, showcasing dynamic lead capture.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
